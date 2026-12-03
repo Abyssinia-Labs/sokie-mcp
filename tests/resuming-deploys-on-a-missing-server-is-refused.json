@@ -1,0 +1,8 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "Following the default branch again on a server the caller can't see is refused, so nothing deploys.",
+  "tool": "resumeDeploys",
+  "input": { "serverId": "no-server-has-this-id" },
+  "expect": { "ok": false },
+  "on": ["dev", "preview"]
+}

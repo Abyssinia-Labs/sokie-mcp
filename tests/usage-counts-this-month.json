@@ -1,0 +1,6 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "This month's calls answer quickly, so an agent can say how busy the workspace is.",
+  "tool": "getUsage",
+  "expect": { "ok": true, "under": "2s" }
+}

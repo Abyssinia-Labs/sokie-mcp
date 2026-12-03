@@ -1,0 +1,7 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "A deploy id that isn't one answers with an error, never with someone else's deploy.",
+  "tool": "getDeploy",
+  "input": { "deploymentId": "no-deploy-has-this-id" },
+  "expect": { "ok": false }
+}

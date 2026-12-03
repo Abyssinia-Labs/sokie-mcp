@@ -1,0 +1,8 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "Making a server in a workspace the caller isn't in is refused, so nothing is made. Its name is also over 64 characters, a second reason to refuse.",
+  "tool": "createServer",
+  "input": { "body": { "name": "no-server-should-be-made-by-this-case-its-name-is-over-sixty-four-characters", "workspace": "no-workspace-has-this-slug" } },
+  "expect": { "ok": false },
+  "on": ["dev", "preview"]
+}

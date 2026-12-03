@@ -1,0 +1,7 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "Asking for this server's first deploy answers with that deploy, not another.",
+  "tool": "getDeployByNumber",
+  "input": { "serverId": "n9759wpav302zc2c84fjtt2qhd8ha26g", "number": 1 },
+  "expect": { "ok": true, "match": { "number": 1 }, "under": "2s" }
+}
