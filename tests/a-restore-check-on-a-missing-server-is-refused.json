@@ -1,0 +1,7 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "Checking a restore on a server the caller can't see answers with an error, never with someone else's plan.",
+  "tool": "checkRestore",
+  "input": { "serverId": "no-server-has-this-id", "number": 1 },
+  "expect": { "ok": false }
+}

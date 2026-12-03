@@ -1,0 +1,8 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "Restoring a deploy on a server the caller can't see is refused, so nothing deploys.",
+  "tool": "restoreDeploy",
+  "input": { "serverId": "no-server-has-this-id", "number": 1 },
+  "expect": { "ok": false },
+  "on": ["dev", "preview"]
+}

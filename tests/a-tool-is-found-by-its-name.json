@@ -1,0 +1,7 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "Asking for getMe on this server answers with getMe, and says it only reads.",
+  "tool": "getServerTool",
+  "input": { "serverId": "n9759wpav302zc2c84fjtt2qhd8ha26g", "name": "getMe" },
+  "expect": { "ok": true, "match": { "name": "getMe", "effect": "read" }, "under": "2s" }
+}

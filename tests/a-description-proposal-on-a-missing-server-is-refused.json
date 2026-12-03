@@ -1,0 +1,8 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "Proposing a tool description on a server the caller can't see is refused, so no pull request opens.",
+  "tool": "proposeToolDescription",
+  "input": { "serverId": "no-server-has-this-id", "name": "getMe", "body": { "description": "Not proposed: this case expects a refusal." } },
+  "expect": { "ok": false },
+  "on": ["dev", "preview"]
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "https://sokie.sh/schema/test.v1.json",
+  "description": "This server has been deployed, and its deploys respect the limit.",
+  "tool": "listDeploys",
+  "input": { "serverId": "n9759wpav302zc2c84fjtt2qhd8ha26g", "limit": 3 },
+  "expect": { "ok": true, "items": { "atLeast": 1, "atMost": 3 }, "under": "2s" }
+}
